@@ -16,7 +16,7 @@
 <br /><br />
 
 <a href="https://k06439841-collab.github.io/portoflio/">
-  <img src="https://img.shields.io/badge/VIEW_MY_PORTFOLIO-0E7490?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View my portfolio" />
+  <img src="https://k06439841-collab.github.io/CVKAREEM/" alt="View my portfolio" />
 </a>
 <a href="https://www.instagram.com/kareem_hesham115/">
   <img src="https://img.shields.io/badge/INSTAGRAM-0B0F14?style=for-the-badge&logo=instagram&logoColor=22D3EE" alt="Instagram" />
